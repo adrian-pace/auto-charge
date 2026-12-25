@@ -72,6 +72,6 @@ docker buildx build \
   --provenance=true \
   --sbom=true \
   --push \
-  -t <your-dockerhub-username>/auto-charge:latest \
+  -t adrianpace/auto-charge:latest \
   .
 ```
